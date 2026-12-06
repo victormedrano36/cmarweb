@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Congregaciones Mita en República Dominicana.">
+  <title>República Dominicana | Congregación Mita</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Y8B8LKVH7D"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', 'G-Y8B8LKVH7D');
+</script>
+<style id="navbar-brand-alignment">
+  /* Marca del navbar: misma separación y peso tipográfico en todas las páginas. */
+  header .logo-container { padding-left: 20px !important; }
+  header .brand { margin-left: 15px; }
+  header .logo, header .brand {
+    font-family: 'Montserrat', sans-serif !important;
+    font-size: 19px !important;
+    font-weight: 400 !important;
+    letter-spacing: 0 !important;
+  }
+  header .logo img, header .brand img { width: 35px; height: 35px; }
+  @media (max-width: 620px) {
+    header .logo-container { padding-left: 20px !important; }
+    header .brand { margin-left: 8px; }
+  }
+</style>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="../index.html" aria-label="Inicio de Congregación Mita">
+        <img src="../Fotos/logo/logo.png" alt="Logotipo de Congregación Mita">
+        <span>Congregación Mita</span>
+      </a>
+      <input class="nav-toggle" type="checkbox" id="nav-toggle">
+      <label class="menu-button" for="nav-toggle"><span></span><span></span><span></span><span class="sr-only">Abrir
+          menú</span></label>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="../Doctrina/doctrina.html">¿Quiénes somos?</a></li>
+          <li><a href="../Lideres_Espirituales/LideresEspirituales.html">Líderes espirituales</a></li>
+          <li>
+            <details>
+              <summary>Música <i class="fa-solid fa-caret-down" aria-hidden="true"></i></summary>
+              <ul class="submenu">
+                <li><a href="../Agrupaciones_Musicales/AgrupacionesMusicales.html#bv">Banda de Mita</a></li>
+                <li><a href="../Agrupaciones_Musicales/AgrupacionesMusicales.html#am">Academias musicales</a></li>
+                <li><a href="../Agrupaciones_Musicales/AgrupacionesMusicales.html#aa">Agrupación de arpas</a></li>
+                <li><a href="../Agrupaciones_Musicales/AgrupacionesMusicales.html#ac">Agrupación de cuerdas</a></li>
+                <li><a href="../Agrupaciones_Musicales/AgrupacionesMusicales.html#acf">Agrupación de cuerdas
+                    frotadas</a></li>
+                <li><a href="../Agrupaciones_Musicales/AgrupacionesMusicales.html#cm">Coro de Mita</a></li>
+              </ul>
+            </details>
+          </li>
+          <li><a class="is-current" href="carrusel.html">Países</a></li>
+          <li><a href="../Preguntas_frecuentes/preguntas_frecuentes.html">Preguntas frecuentes</a></li>
+          <li>
+            <details>
+              <summary>Más de nosotros <i class="fa-solid fa-caret-down" aria-hidden="true"></i></summary>
+              <ul class="submenu">
+                <li><a href="../Templo principal/templo.html">Templo principal</a></li>
+                <li><a href="../Cuerpos_Ministeriales/CuerposMinisteriales.html">Cuerpos ministeriales</a></li>
+                <li><a href="../Obra_Social/ObraSocial.html">Obra social</a></li>
+                <li><a href="../Ninez_Juventud/ninez_juventud.html">Niñez y juventud</a></li>
+                <li><a href="../Eventos_Historicos/EventosHistoricos.html">Eventos históricos</a></li>
+                <li><a href="../Contacto/contacto.html">Contáctanos</a></li>
+              </ul>
+            </details>
+          </li>
+          <li>
+            <details class="languages">
+              <summary aria-label="Seleccionar idioma"><i class="fa-solid fa-earth-americas" aria-hidden="true"></i><i
+                  class="fa-solid fa-caret-down" aria-hidden="true"></i></summary>
+              <ul class="submenu">
+                <li><a href="#" aria-current="page">Español</a></li>
+                <li><a href="../ingles/Pagina_Principal/index.html">English</a></li>
+                <li><a href="../italiano/Pagina_Principal/index.html">Italiano</a></li>
+                <li><a href="../aleman/Pagina_Principal/index.html">Deutsch</a></li>
+                <li><a href="../Portugues/Pagina_Principal/index.html">Português</a></li>
+                <li><a href="../frances/Pagina_Principal/index.html">Français</a></li>
+                <li><a href="../mandarin/Pagina_Principal/index.html">中国人</a></li>
+              </ul>
+            </details>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Congregación Mita</p>
+        <h1>República Dominicana</h1>
+        <p>Encuentra las congregaciones y sus datos de contacto.</p>
+      </div>
+    </section>
+    <nav class="country-nav" aria-label="Navegación de países"><a class="active" href="santo_domingo.html">Inicio</a><a
+        href="galeriapaises.html">Países</a><a href="carrusel.html">Carrusel</a><a href="resenard.html">Reseña
+        histórica</a></nav>
+    <section class="locations">
+      <div class="section-heading">
+        <p class="eyebrow">Direcciones</p>
+        <h2>Congregaciones en República Dominicana</h2>
+      </div>
+      <article class="location-card featured">
+        <div class="location-image"><img src="../Fotos/10.paises/templos/santodomingo_templo.jpeg"
+            alt="Templo Santo Domingo"></div>
+        <div class="location-content"><span class="card-label">Templo principal</span>
+          <h3>Congregación Mita</h3>
+          <address>Santo Domingo, República Dominicana.</address>
+          <div class="card-actions"><a class="map-link"
+              href="https://www.google.com/maps/search/?api=1&amp;query=Congregacion+Mita%2C+Santo+Domingo%2C+Republica+Dominicana"
+              target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Ver
+              ubicación</a><button class="copy-button" type="button" data-copy="Santo Domingo, República Dominicana."><i
+                class="fa-regular fa-copy" aria-hidden="true"></i> Copiar</button><a class="map-link"
+              href="tel:+18095690069"><i class="fa-solid fa-phone" aria-hidden="true"></i> 809-569-0069</a></div>
+        </div>
+      </article>
+      <div class="location-grid">
+        <article class="location-card">
+          <div class="location-content">
+            <h3>Santiago</h3>
+            <address>Santiago, República Dominicana.</address>
+            <div class="card-actions"><a class="map-link"
+                href="https://www.google.com/maps/search/?api=1&amp;query=Santiago%2C+Republica+Dominicana"
+                target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                Ver ubicación</a><button class="copy-button" type="button"
+                data-copy="Santiago, República Dominicana."><i class="fa-regular fa-copy" aria-hidden="true"></i>
+                Copiar</button><a class="map-link" href="tel:8095752637"><i class="fa-solid fa-phone"
+                  aria-hidden="true"></i> 809-575-2637</a></div>
+          </div>
+        </article>
+        <article class="location-card">
+          <div class="location-content">
+            <h3>Bonao</h3>
+            <address>Bonao, República Dominicana.</address>
+            <div class="card-actions"><a class="map-link"
+                href="https://www.google.com/maps/search/?api=1&amp;query=Bonao%2C+Republica+Dominicana" target="_blank"
+                rel="noopener noreferrer"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Ver
+                ubicación</a><button class="copy-button" type="button" data-copy="Bonao, República Dominicana."><i
+                  class="fa-regular fa-copy" aria-hidden="true"></i> Copiar</button><a class="map-link"
+                href="tel:8296834235"><i class="fa-solid fa-phone" aria-hidden="true"></i> 829-683-4235</a></div>
+          </div>
+        </article>
+        <article class="location-card">
+          <div class="location-content">
+            <h3>San Francisco de Macorís</h3>
+            <address>San Francisco de Macorís, República Dominicana.</address>
+            <div class="card-actions"><a class="map-link"
+                href="https://www.google.com/maps/search/?api=1&amp;query=San+Francisco+de+Macorís%2C+Republica+Dominicana"
+                target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                Ver ubicación</a><button class="copy-button" type="button"
+                data-copy="San Francisco de Macorís, República Dominicana."><i class="fa-regular fa-copy"
+                  aria-hidden="true"></i> Copiar</button></div>
+          </div>
+        </article>
+        <article class="location-card">
+          <div class="location-content">
+            <h3>Cotuí</h3>
+            <address>Cotuí, República Dominicana.</address>
+            <div class="card-actions"><a class="map-link"
+                href="https://www.google.com/maps/search/?api=1&amp;query=Cotuí%2C+Republica+Dominicana" target="_blank"
+                rel="noopener noreferrer"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Ver
+                ubicación</a><button class="copy-button" type="button" data-copy="Cotuí, República Dominicana."><i
+                  class="fa-regular fa-copy" aria-hidden="true"></i> Copiar</button><a class="map-link"
+                href="tel:8095852162"><i class="fa-solid fa-phone" aria-hidden="true"></i> 809-585-2162</a></div>
+          </div>
+        </article>
+        <article class="location-card">
+          <div class="location-content">
+            <h3>Moca</h3>
+            <address>Moca, República Dominicana.</address>
+            <div class="card-actions"><a class="map-link"
+                href="https://www.google.com/maps/search/?api=1&amp;query=Moca%2C+Republica+Dominicana" target="_blank"
+                rel="noopener noreferrer"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Ver
+                ubicación</a><button class="copy-button" type="button" data-copy="Moca, República Dominicana."><i
+                  class="fa-regular fa-copy" aria-hidden="true"></i> Copiar</button><a class="map-link"
+                href="tel:8098373137"><i class="fa-solid fa-phone" aria-hidden="true"></i> 809-837-3137</a></div>
+          </div>
+        </article>
+        <article class="location-card">
+          <div class="location-content">
+            <h3>Villa Vásquez</h3>
+            <address>Villa Vásquez, República Dominicana.</address>
+            <div class="card-actions"><a class="map-link"
+                href="https://www.google.com/maps/search/?api=1&amp;query=Villa+Vásquez%2C+Republica+Dominicana"
+                target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                Ver ubicación</a><button class="copy-button" type="button"
+                data-copy="Villa Vásquez, República Dominicana."><i class="fa-regular fa-copy" aria-hidden="true"></i>
+                Copiar</button><a class="map-link" href="tel:8295200609"><i class="fa-solid fa-phone"
+                  aria-hidden="true"></i> 829-520-0609</a></div>
+          </div>
+        </article>
+        <article class="location-card">
+          <div class="location-content">
+            <h3>Puerto Plata</h3>
+            <address>Puerto Plata, República Dominicana.</address>
+            <div class="card-actions"><a class="map-link"
+                href="https://www.google.com/maps/search/?api=1&amp;query=Puerto+Plata%2C+Republica+Dominicana"
+                target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                Ver ubicación</a><button class="copy-button" type="button"
+                data-copy="Puerto Plata, República Dominicana."><i class="fa-regular fa-copy" aria-hidden="true"></i>
+                Copiar</button><a class="map-link" href="tel:8095711788"><i class="fa-solid fa-phone"
+                  aria-hidden="true"></i> 809-571-1788</a></div>
+          </div>
+        </article>
+        <article class="location-card">
+          <div class="location-content">
+            <h3>Boca de Mao</h3>
+            <address>Boca de Mao, República Dominicana.</address>
+            <div class="card-actions"><a class="map-link"
+                href="https://www.google.com/maps/search/?api=1&amp;query=Boca+de+Mao%2C+Republica+Dominicana"
+                target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                Ver ubicación</a><button class="copy-button" type="button"
+                data-copy="Boca de Mao, República Dominicana."><i class="fa-regular fa-copy" aria-hidden="true"></i>
+                Copiar</button></div>
+          </div>
+        </article>
+        <article class="location-card">
+          <div class="location-content">
+            <h3>Maizal</h3>
+            <address>Maizal, República Dominicana.</address>
+            <div class="card-actions"><a class="map-link"
+                href="https://www.google.com/maps/search/?api=1&amp;query=Maizal%2C+Republica+Dominicana"
+                target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                Ver ubicación</a><button class="copy-button" type="button" data-copy="Maizal, República Dominicana."><i
+                  class="fa-regular fa-copy" aria-hidden="true"></i> Copiar</button></div>
+          </div>
+        </article>
+        <article class="location-card">
+          <div class="location-content">
+            <h3>Laguna Salada</h3>
+            <address>Laguna Salada, República Dominicana.</address>
+            <div class="card-actions"><a class="map-link"
+                href="https://www.google.com/maps/search/?api=1&amp;query=Laguna+Salada%2C+Republica+Dominicana"
+                target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                Ver ubicación</a><button class="copy-button" type="button"
+                data-copy="Laguna Salada, República Dominicana."><i class="fa-regular fa-copy" aria-hidden="true"></i>
+                Copiar</button></div>
+          </div>
+        </article>
+        <article class="location-card">
+          <div class="location-content">
+            <h3>Mao</h3>
+            <address>Mao, República Dominicana.</address>
+            <div class="card-actions"><a class="map-link"
+                href="https://www.google.com/maps/search/?api=1&amp;query=Mao%2C+Republica+Dominicana" target="_blank"
+                rel="noopener noreferrer"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Ver
+                ubicación</a><button class="copy-button" type="button" data-copy="Mao, República Dominicana."><i
+                  class="fa-regular fa-copy" aria-hidden="true"></i> Copiar</button></div>
+          </div>
+        </article>
+        <article class="location-card">
+          <div class="location-content">
+            <h3>Nagua</h3>
+            <address>Nagua, República Dominicana.</address>
+            <div class="card-actions"><a class="map-link"
+                href="https://www.google.com/maps/search/?api=1&amp;query=Nagua%2C+Republica+Dominicana" target="_blank"
+                rel="noopener noreferrer"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Ver
+                ubicación</a><button class="copy-button" type="button" data-copy="Nagua, República Dominicana."><i
+                  class="fa-regular fa-copy" aria-hidden="true"></i> Copiar</button></div>
+          </div>
+        </article>
+        <article class="location-card">
+          <div class="location-content">
+            <h3>San Cristóbal</h3>
+            <address>San Cristóbal, República Dominicana.</address>
+            <div class="card-actions"><a class="map-link"
+                href="https://www.google.com/maps/search/?api=1&amp;query=San+Cristóbal%2C+Republica+Dominicana"
+                target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                Ver ubicación</a><button class="copy-button" type="button"
+                data-copy="San Cristóbal, República Dominicana."><i class="fa-regular fa-copy" aria-hidden="true"></i>
+                Copiar</button><a class="map-link" href="tel:8094215912"><i class="fa-solid fa-phone"
+                  aria-hidden="true"></i> 809-421-5912</a></div>
+          </div>
+        </article>
+        <article class="location-card">
+          <div class="location-content">
+            <h3>Azua</h3>
+            <address>Azua, República Dominicana.</address>
+            <div class="card-actions"><a class="map-link"
+                href="https://www.google.com/maps/search/?api=1&amp;query=Azua%2C+Republica+Dominicana" target="_blank"
+                rel="noopener noreferrer"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Ver
+                ubicación</a><button class="copy-button" type="button" data-copy="Azua, República Dominicana."><i
+                  class="fa-regular fa-copy" aria-hidden="true"></i> Copiar</button></div>
+          </div>
+        </article>
+        <article class="location-card">
+          <div class="location-content">
+            <h3>Villarpando</h3>
+            <address>Villarpando, República Dominicana.</address>
+            <div class="card-actions"><a class="map-link"
+                href="https://www.google.com/maps/search/?api=1&amp;query=Villarpando%2C+Republica+Dominicana"
+                target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                Ver ubicación</a><button class="copy-button" type="button"
+                data-copy="Villarpando, República Dominicana."><i class="fa-regular fa-copy" aria-hidden="true"></i>
+                Copiar</button></div>
+          </div>
+        </article>
+        <article class="location-card">
+          <div class="location-content">
+            <h3>San Juan</h3>
+            <address>San Juan, República Dominicana.</address>
+            <div class="card-actions"><a class="map-link"
+                href="https://www.google.com/maps/search/?api=1&amp;query=San+Juan%2C+Republica+Dominicana"
+                target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                Ver ubicación</a><button class="copy-button" type="button"
+                data-copy="San Juan, República Dominicana."><i class="fa-regular fa-copy" aria-hidden="true"></i>
+                Copiar</button></div>
+          </div>
+        </article>
+        <article class="location-card">
+          <div class="location-content">
+            <h3>Barahona y Salinas</h3>
+            <address>Barahona y Salinas, República Dominicana.</address>
+            <div class="card-actions"><a class="map-link"
+                href="https://www.google.com/maps/search/?api=1&amp;query=Barahona+y+Salinas%2C+Republica+Dominicana"
+                target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                Ver ubicación</a><button class="copy-button" type="button"
+                data-copy="Barahona y Salinas, República Dominicana."><i class="fa-regular fa-copy"
+                  aria-hidden="true"></i> Copiar</button></div>
+          </div>
+        </article>
+        <article class="location-card">
+          <div class="location-content">
+            <h3>Jimaní y Neyba</h3>
+            <address>Jimaní y Neyba, República Dominicana.</address>
+            <div class="card-actions"><a class="map-link"
+                href="https://www.google.com/maps/search/?api=1&amp;query=Jimaní+y+Neyba%2C+Republica+Dominicana"
+                target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                Ver ubicación</a><button class="copy-button" type="button"
+                data-copy="Jimaní y Neyba, República Dominicana."><i class="fa-regular fa-copy" aria-hidden="true"></i>
+                Copiar</button><a class="map-link" href="tel:8293856920"><i class="fa-solid fa-phone"
+                  aria-hidden="true"></i> 829-385-6920</a></div>
+          </div>
+        </article>
+        <article class="location-card">
+          <div class="location-content">
+            <h3>San Pedro de Macorís</h3>
+            <address>San Pedro de Macorís, República Dominicana.</address>
+            <div class="card-actions"><a class="map-link"
+                href="https://www.google.com/maps/search/?api=1&amp;query=San+Pedro+de+Macorís%2C+Republica+Dominicana"
+                target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                Ver ubicación</a><button class="copy-button" type="button"
+                data-copy="San Pedro de Macorís, República Dominicana."><i class="fa-regular fa-copy"
+                  aria-hidden="true"></i> Copiar</button></div>
+          </div>
+        </article>
+        <article class="location-card">
+          <div class="location-content">
+            <h3>Hato Mayor e Higüey</h3>
+            <address>Hato Mayor e Higüey, República Dominicana.</address>
+            <div class="card-actions"><a class="map-link"
+                href="https://www.google.com/maps/search/?api=1&amp;query=Hato+Mayor+e+Higüey%2C+Republica+Dominicana"
+                target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                Ver ubicación</a><button class="copy-button" type="button"
+                data-copy="Hato Mayor e Higüey, República Dominicana."><i class="fa-regular fa-copy"
+                  aria-hidden="true"></i> Copiar</button></div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+    <!-- Footer -->
+  <footer>
+    <div class="socialMediaIcons">
+      <div class="wrapper">
+        <a href="https://www.instagram.com/congregacionmitainc/" target="_blank">
+          <div class="button">
+            <div class="icon"><i class="fa-brands fa-instagram"></i></div>
+            <span>Instagram</span>
+          </div>
+        </a>
+
+        <a href="https://www.facebook.com/CongregacionMita" target="_blank">
+          <div class="button">
+            <div class="icon"><i class="fa-brands fa-facebook"></i></div>
+            <span>Facebook</span>
+          </div>
+        </a>
+
+        <a href="https://www.youtube.com/@CongregacionMitaInc/videos" target="_blank">
+          <div class="button">
+            <div class="icon"><i class="fa-brands fa-youtube"></i></div>
+            <span>Youtube</span>
+          </div>
+        </a>
+
+        <a href="mailto:oots@congregacionmita.org">
+          <div class="button">
+            <div class="icon"><i class="fa-solid fa-envelope"></i></div>
+            <span>Contacto</span>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <div class="divider-icon" id="dividerIconFooter">
+      <p><img src="../Fotos/logo/logo.png" /></p>
+    </div>
+
+    <div class="footer-bottom">
+      <p>
+        Congregación Mita Inc. Copyright © 2026 Derechos Reservados. Términos y Condiciones
+      </p>
+    </div>
+  </footer>
+  <script>document.querySelectorAll(".copy-button").forEach(b => b.addEventListener("click", () => navigator.clipboard.writeText(b.dataset.copy)));</script>
+<script id="dropdown-hover-script">
+  (() => {
+    const supportsHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+    if (!supportsHover) return;
+    document.querySelectorAll('.main-nav details').forEach((menu) => {
+      menu.addEventListener('mouseenter', () => { menu.open = true; });
+      menu.addEventListener('mouseleave', () => { menu.open = false; });
+    });
+  })();
+</script>
+</body>
+
+</html>

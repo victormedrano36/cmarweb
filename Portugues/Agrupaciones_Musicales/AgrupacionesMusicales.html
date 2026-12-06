@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grupos musicais</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="../Pagina_Principal/favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="../Pagina_Principal/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../Pagina_Principal/favicon/favicon-16x16.png">
+  <link rel="manifest" href="Pagina_Principal/favicon/site.webmanifest">
+  <!-- Archico CSS principal -->
+  <link rel="stylesheet" href="./AgrupacionesMusicales.css">
+  <!-- Para iconos de Fontawesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css"
+    integrity="sha512-xh6O/CkQoPOWDdYTDqeRdPCVd1SpvCA9XXcUnZS2FmJNp1coAFzvtCN9BmamE+4aHK8yyUHUSCcJHgXloTyT2A=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- Libreria Lightbox para las galerias de imagenes -->
+  <link rel="stylesheet" href="../lightbox/lightbox.css">
+</head>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Y8B8LKVH7D"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-Y8B8LKVH7D');
+</script>
+
+<body>
+
+  <!-- Navigation Bar -->
+  <header>
+    <div class="container">
+      <input type="checkbox" name="" id="check">
+
+      <div class="logo-container">
+        <a href="../Pagina_Principal/index.html" class="logo"><img src="../../Fotos/logo/logo.png"> Congregação Mita </a>
+      </div>
+
+      <div class="nav-btn">
+        <div class="nav-links">
+          <ul>
+            <li class="nav-link" style="--i: .6s">
+              <a href="../Doctrina/doctrina.html">Quem somos?</a>
+            </li>
+            <li class="nav-link" style="--i: .86s">
+              <a href="../Lideres_Espirituales/LideresEspirituales.html"> Líderes espirituais</a>
+              <!--<div class="dropdown">
+                <ul>
+                  <li class="dropdown-link">
+                    <a href="../Lideres_Espirituales/LideresEspirituales.html">Juanita García Peraza</a>
+                  </li>
+                  <li class="dropdown-link">
+                    <a href="../Lideres_Espirituales/LideresEspirituales.html">Teófilo Vargas Seín</a>
+                  </li>
+                  <li class="dropdown-link">
+                    <a href="../Lideres_Espirituales/LideresEspirituales.html">Rosinín Rodríguez Pérez</a>
+                  </li>
+                </ul>
+              </div>-->
+            </li>
+            <li class="nav-link" style="--i: 1.1s">
+              <a href="../Agrupaciones_Musicales/AgrupacionesMusicales.html">Música <i
+                  class="fa-solid fa-caret-down"></i></a>
+              <div class="dropdown">
+                <ul>
+                  <li class="dropdown-link">
+                    <a href="../Agrupaciones_Musicales/AgrupacionesMusicales.html#bv">Banda
+                      Mita</a>
+                  </li>
+                  <li class="dropdown-link">
+                    <a href="../Agrupaciones_Musicales/AgrupacionesMusicales.html#am">Academias musicais</a>
+                  </li>
+                  <li class="dropdown-link">
+                    <a href="../Agrupaciones_Musicales/AgrupacionesMusicales.html#aa">Agrupamento de Harpas</a>
+                  </li>
+                  <li class="dropdown-link">
+                    <a href="../Agrupaciones_Musicales/AgrupacionesMusicales.html#ac">Agrupamento de Strings
+                    </a>
+                  </li>
+                  <li class="dropdown-link">
+                    <a href="../Agrupaciones_Musicales/AgrupacionesMusicales.html#acf">Agrupamento de cordas curvadas
+                    </a>
+                  </li>
+                  <li class="dropdown-link">
+                    <a href="../Agrupaciones_Musicales/AgrupacionesMusicales.html#cm">Mita Coro
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </li>
+            <li class="nav-link" style="--i: 1.1s">
+              <a href="../Paises/carrusel.html">Países</a>
+            </li>
+            <li class="nav-link" style="--i: 1.1s">
+              <a href="#">Um pouco mais de Nós <i class="fa-solid fa-caret-down i4"></i></a>
+              <div class="dropdown">
+                <ul>
+                  <li class="dropdown-link">
+                    <a href="../Templo principal/templo.html">Templo principal</a>
+                  </li>
+                  <li class="dropdown-link">
+                    <a href="../Cuerpos_Ministeriales/CuerposMinisteriales.html">Órgãos ministeriais</a>
+                  </li>
+                  <li class="dropdown-link">
+                    <a href="../Obra_Social/ObraSocial.html">Trabalho social</a>
+                  </li>
+                  <li class="dropdown-link">
+                    <a href="../Ninez_Juventud/ninez_juventud.html">Infância e juventude</a>
+                  </li>
+                  <li class="dropdown-link">
+                    <a href="../Eventos_Historicos/EventosHistoricos.html">Eventos históricos</a>
+                  </li>
+
+                  <li class="dropdown-link">
+                    <a href="../Contacto/contacto.html">Contate-nos</a>
+                  </li>
+                </ul>
+              </div>
+            </li>
+            <li class="nav-link" style="--i: 1.1s">
+              <a href="#"><i class="fa-solid fa-earth-americas" style="font-size: 20px; padding-top: 10px; "></i> <i
+                  class="fa-solid fa-caret-down i5"></i></a>
+              <div class="dropdown dropdown-idiomas">
+                <ul>
+                  <li class="dropdown-link">
+                    <a href="../../index.html">Español</a>
+                  </li>
+                  <li class="dropdown-link">
+                    <a href="../../ingles/Pagina_Principal/index.html">English</a>
+                  </li>
+                  <li class="dropdown-link">
+                    <a href="../../italiano/Pagina_Principal/index.html">Italiano</a>
+                  </li>
+                  <li class="dropdown-link">
+                    <a href="../../aleman/Pagina_Principal/index.html">Deutsch</a>
+                  </li>
+                  <li class="dropdown-link">
+                    <a href="#">Português</a>
+                  </li>
+                  <li class="dropdown-link">
+                    <a href="../../frances/Pagina_Principal/index.html">Français</a>
+                  </li>
+                  <!--<!--<li class="dropdown-link">
+                    <a href="#">日本</a>
+                  </li> -->
+                  <li class="dropdown-link">
+                    <a href="../../mandarin/Pagina_Principal/index.html">中国人</a>
+                  </li>
+                </ul>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="hamburger-menu-container">
+        <div class="hamburger-menu">
+          <div></div>
+        </div>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Contenido Princial -->
+
+  <div class="title">
+    <h1>Grupos musicais</h1>
+  </div>
+
+  <section class="about" id="bv">
+    <div class="content">
+      <div class="text">
+        <h1>Banda Mita</h1>
+        <h5>Fundada em 1956 </h5>
+        <P>A Banda de Mita de Puerto Rico é composta por 130 músicos. Ele tem se destacado em várias atividades
+          governamentais, cívicas, culturais e sociais dentro e fora do país. Ele representou Porto Rico no Desfile de
+          Porto Rico em Nova York, na Exposição Universal de Sevilha, Espanha, e em inúmeras atividades em Porto Rico e
+          internacionalmente. Ganhou prêmios por sua qualidade de som, sua formação e uniforme de gala.</P>
+      </div>
+      <div class="bandCarousel">
+        <a href="../../Fotos/4.agrupaciones_musicales/banda8.jpg" data-lightbox="models"
+          data-title="Izquierda anterior - Derecha siguiente">
+          <img src="../../Fotos/4.agrupaciones_musicales/banda8.jpg" class="mainPicture">
+        </a>
+      </div>
+      <h1 class="galleryH1">Galería</h1><i class="fa-light fa-trumpet"></i>
+      <div class="galleryInfo">Toque na foto para ver mais</div>
+      <div class="gallery">
+        <a href="../../Fotos/4.agrupaciones_musicales/banda1.jpeg" data-lightbox="models" data-title="Banda Mita">
+          <img src="../../Fotos/4.agrupaciones_musicales/banda1.jpeg">
+        </a>
+        <a href="../../Fotos/4.agrupaciones_musicales/banda2.jpg" data-lightbox="models" data-title="Banda Mita">
+          <img src="../../Fotos/4.agrupaciones_musicales/banda2.jpg" alt="Banda de la Congregación Mita">
+        </a>
+        <a href="../../Fotos/4.agrupaciones_musicales/banda3.jpg" data-lightbox="models" data-title="Banda Mita">
+          <img src="../../Fotos/4.agrupaciones_musicales/banda3.jpg" alt="Banda de la Congregación Mita">
+        </a>
+        <a href="../../Fotos/4.agrupaciones_musicales/banda4.jpg" data-lightbox="models" data-title="Banda Mita">
+          <img src="../../Fotos/4.agrupaciones_musicales/banda4.jpg" alt="Banda de la Congregación Mita">
+        </a>
+        <a href="../../Fotos/4.agrupaciones_musicales/banda5.jpg" data-lightbox="models" data-title="Banda Mita">
+          <img src="../../Fotos/4.agrupaciones_musicales/banda5.jpg" alt="Banda de la Congregación Mita">
+        </a>
+        <a href="../../Fotos/4.agrupaciones_musicales/banda6.jpg" data-lightbox="models" data-title="Banda Mita">
+          <img src="../../Fotos/4.agrupaciones_musicales/banda6.jpg">
+        </a>
+        <a href="../../Fotos/4.agrupaciones_musicales/banda7.jpg" data-lightbox="models" data-title="Banda Mita">
+          <img src="../../Fotos/4.agrupaciones_musicales/banda7.jpg" alt="Banda de la Congregación Mita">
+        </a>
+        <a href="../../Fotos/4.agrupaciones_musicales/banda8.jpg" data-lightbox="models" data-title="Banda Mita">
+          <img src="../../Fotos/4.agrupaciones_musicales/banda8.jpg" alt="Banda de la Congregación Mita">
+        </a>
+      </div>
+      <div class="SMLinkContainer">
+        <a href="https://www.facebook.com/BandaMita" target="_blank" class="SMLink"><i
+            class="fa-brands fa-facebook"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider-icon">
+    <p><img src="../../Fotos/logo/logo.png" /></p>
+  </div>
+
+  <section class="about" id="am">
+    <div class="content">
+      <div class="bandCarousel">
+        <a href="../../Fotos/4.agrupaciones_musicales/academia1.jpg" data-lightbox="models"
+          data-title="Izquierda anterior - Derecha siguiente">
+          <img src="../../Fotos/4.agrupaciones_musicales/academia1.jpg" class="mainPicture">
+        </a>
+      </div>
+      <div class="text">
+        <h1>Academias musicais</h1>
+        <P>Os irmãos da Congregação que desejam fazer parte da Banda ou outro grupo ingressam na Academia para receber
+          conhecimentos musicais de profissionais da área. Essas aulas são gratuitas e são ministradas por professores
+          de música no horário disponível. Os alunos aprendem a solfegrar, desenvolvem técnicas instrumentais e de
+          interpretação.</P>
+      </div>
+      <h1 class="galleryH1">Galería</h1><i class="fa-light fa-trumpet"></i>
+      <div class="galleryInfo">Toque na foto para ver mais</div>
+      <div class="gallery" id="amGallery">
+        <a href="../../Fotos/4.agrupaciones_musicales/academia2.jpg" data-lightbox="models"
+          data-title="Izquierda anterior - Derecha siguiente">
+          <img src="../../Fotos/4.agrupaciones_musicales/academia2.jpg">
+        </a>
+        <a href="../../Fotos/4.agrupaciones_musicales/academia3.jpg" data-lightbox="models"
+          data-title="Izquierda anterior - Derecha siguiente">
+          <img src="../../Fotos/4.agrupaciones_musicales/academia3.jpg">
+        </a>
+        <a href="../../Fotos/4.agrupaciones_musicales/academia4.jpg" data-lightbox="models"
+          data-title="Izquierda anterior - Derecha siguiente">
+          <img src="../../Fotos/4.agrupaciones_musicales/academia4.jpg">
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider-icon">
+    <p><img src="../../Fotos/logo/logo.png" /></p>
+  </div>
+
+  <section class="about" id="aa">
+    <div class="content">
+      <div class="text">
+        <h1>Agrupamento de Harpas</h1>
+        <h5>Fundada em 1986</h5>
+        <P>É a única Harp Association em Porto Rico. Goza de grande prestígio em Porto Rico; tem participado de inúmeras
+          atividades governamentais, cívicas, sociais e culturais. Recebemos constantemente elogios ao nosso grupo e
+          centenas de convites para participar de diversas atividades. Eles oficiam em todos os nossos serviços
+          religiosos cantando hinos de louvor a Deus.</P>
+      </div>
+      <div class="bandCarousel">
+        <a href="../../Fotos/4.agrupaciones_musicales/arpas1.jpg" data-lightbox="models" data-title="Izquierda anterior - Derecha siguiente">
+          <img src="../../Fotos/4.agrupaciones_musicales/arpas1.jpg" class="mainPicture">
+        </a>
+      </div>
+      <div class="SMLinkContainer" id="arpasFaceLink">
+        <a href="https://www.facebook.com/ArpasdeMita" target="_blank" class="SMLink"><i
+            class="fa-brands fa-facebook"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider-icon">
+    <p><img src="../../Fotos/logo/logo.png" /></p>
+  </div>
+
+  <section class="about" id="ac">
+    <div class="content">
+      <div class="bandCarousel">
+        <a href="../../Fotos/4.agrupaciones_musicales/cuerdas1.jpg" data-lightbox="models" data-title="Izquierda anterior - Derecha siguiente">
+          <img src="../../Fotos/4.agrupaciones_musicales/cuerdas1.jpg" class="mainPicture">
+        </a>
+      </div>
+      <div class="text">
+        <h1>Agrupamento de Strings</h1>
+        <h5>Fundada em 1950</h5>
+        <P>Atualmente conta com 75 membros. Os instrumentos que fazem parte deste grupo são: violão, cuatro
+          porto-riquenho, requinto, tiple, bandolim, contrabaixo e percussão. Este grupo musical tem participado em
+          diversas atividades culturais e oficia em todos os nossos serviços religiosos. Além disso, acompanham os
+          pregadores às diversas cidades levando a mensagem da salvação.</P>
+      </div>
+      <h1 class="galleryH1">Galería</h1>
+      <div class="galleryInfo">Toque na foto para ver mais</div>
+      <div class="gallery">
+        <a href="../../Fotos/4.agrupaciones_musicales/cuerdas2.jpg" data-lightbox="models" data-title="Izquierda anterior - Derecha siguiente">
+          <img src="../../Fotos/4.agrupaciones_musicales/cuerdas2.jpg">
+        </a>
+        <a href="../../Fotos/4.agrupaciones_musicales/cuerdas3.jpg" data-lightbox="models"
+          data-title="Izquierda anterior - Derecha siguiente">
+          <img src="../../Fotos/4.agrupaciones_musicales/cuerdas3.jpg">
+        </a>
+        <a href="../../Fotos/4.agrupaciones_musicales/cuerdas4.jpg" data-lightbox="models"
+          data-title="Izquierda anterior - Derecha siguiente">
+          <img src="../../Fotos/4.agrupaciones_musicales/cuerdas4.jpg">
+        </a>
+        <a href="../../Fotos/4.agrupaciones_musicales/cuerdas5.jpg" data-lightbox="models"
+          data-title="Izquierda anterior - Derecha siguiente">
+          <img src="../../Fotos/4.agrupaciones_musicales/cuerdas5.jpg">
+        </a>
+        <a href="../../Fotos/4.agrupaciones_musicales/cuerdas6.jpg" data-lightbox="models"
+          data-title="Izquierda anterior - Derecha siguiente">
+          <img src="../../Fotos/4.agrupaciones_musicales/cuerdas6.jpg">
+        </a>
+        
+      </div>
+      <div class="SMLinkContainer">
+        <a href="https://www.facebook.com/bandadecuerdasdemita" target="_blank" class="SMLink"><i
+            class="fa-brands fa-facebook"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider-icon">
+    <p><img src="../../Fotos/logo/logo.png" /></p>
+  </div>
+
+  <section class="about" id="acf">
+    <div class="content">
+      <div class="bandCarousel">
+        <a href="../../Fotos/4.agrupaciones_musicales/violines1.jpg" data-lightbox="models"
+          data-title="Izquierda anterior - Derecha siguiente">
+          <img src="../../Fotos/4.agrupaciones_musicales/violines1.jpg" class="mainPicture">
+        </a>
+      </div>
+      <div class="text">
+        <h1>Agrupamento de cordas curvadas</h1>
+        <h5>Fundada em 2007</h5>
+
+        <p>Nous avons un groupe de cordes frottées composé de violons, altos, violoncelles et contrebasses, il a été
+          fondé en 2007.
+          et compte environ 25 musiciens.
+        </p>
+      </div>
+      <h1 class="galleryH1">Galería</h1>
+      <div class="galleryInfo">Toque na foto para ver mais</div>
+      <div class="gallery">
+        <a href="../../Fotos/4.agrupaciones_musicales/violines2.jpg" data-lightbox="models"
+          data-title="Izquierda anterior - Derecha siguiente">
+          <img src="../../Fotos/4.agrupaciones_musicales/violines2.jpg">
+        </a>
+        <a href="../../Fotos/4.agrupaciones_musicales/violines3.jpg" data-lightbox="models"
+          data-title="Izquierda anterior - Derecha siguiente">
+          <img src="../../Fotos/4.agrupaciones_musicales/violines3.jpg">
+        </a>
+        <a href="../../Fotos/Cuerdas/2012.jpeg" data-lightbox="models"
+          data-title="Izquierda anterior - Derecha siguiente">
+          <img src="../../Fotos/Cuerdas/2012.jpeg">
+        </a>
+  </section>
+
+  <div class="divider-icon">
+    <p><img src="../../Fotos/logo/logo.png" /></p>
+  </div>
+
+  <section class="about" id="cm">
+    <div class="content">
+      <div class="text">
+        <h1>Mita coro</h1>
+        <h5>Fundado em 1990</h5>
+        <P>É composto por 25 membros jovens e adultos, que oficiam nos serviços religiosos da Congregação interpretando
+          hinos de louvor a Deus. Eles são agrupados nas seguintes vozes: sopranos, contraltos, tenores e baixos.
+          Periodicamente oferecem shows para a alegria da comunidade em geral.</P>
+      </div>
+      <div class="bandCarousel">
+        <a href="../../Fotos/4.agrupaciones_musicales/coro1.jpeg" data-lightbox="models" data-title="Izquierda anterior - Derecha siguiente">
+          <img src="../../Fotos/4.agrupaciones_musicales/coro1.jpeg" class="mainPicture">
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="socialMediaIcons">
+      <div class="wrapper">
+        <a href="https://www.instagram.com/congregacionmitainc/" target="_blank">
+          <div class="button">
+            <div class="icon"><i class="fa-brands fa-instagram"></i></div>
+            <span>Instagram</span>
+          </div>
+        </a>
+
+        <a href="https://www.facebook.com/CongregacionMita" target="_blank">
+          <div class="button">
+            <div class="icon"><i class="fa-brands fa-facebook"></i></div>
+            <span>Facebook</span>
+          </div>
+        </a>
+
+        <a href="https://www.youtube.com/@CongregacionMitaInc/videos" target="_blank">
+          <div class="button">
+            <div class="icon"><i class="fa-brands fa-youtube"></i></div>
+            <span>Youtube</span>
+          </div>
+        </a>
+
+        <a href="mailto:oots@congregacionmita.org">
+          <div class="button">
+            <div class="icon"><i class="fa-solid fa-envelope"></i></div>
+            <span>Contacto</span>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <div class="divider-icon" id="dividerIconFooter">
+      <p><img src="../../Fotos/logo/logo.png" /></p>
+    </div>
+
+    <div class="footer-bottom">
+      <p>Congregação Mita Inc. Copyright © 2025 Todos os direitos reservados. Termos e Condições</p>
+    </div>
+  </footer>
+
+
+  <!-- Para los iconos -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+  <!-- Script -->
+  <script src="./AgrupacionesMusicales.js"></script>
+  <script src="../lightbox/lightbox-plus-jquery.js"></script>
+</body>
+
+</html>

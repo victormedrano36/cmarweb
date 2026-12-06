@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Costa Rica | Congregación Mita</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Y8B8LKVH7D"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', 'G-Y8B8LKVH7D');
+</script>
+<style id="navbar-brand-alignment">
+  /* Marca del navbar: misma separación y peso tipográfico en todas las páginas. */
+  header .logo-container { padding-left: 20px !important; }
+  header .brand { margin-left: 15px; }
+  header .logo, header .brand {
+    font-family: 'Montserrat', sans-serif !important;
+    font-size: 19px !important;
+    font-weight: 400 !important;
+    letter-spacing: 0 !important;
+  }
+  header .logo img, header .brand img { width: 35px; height: 35px; }
+  @media (max-width: 620px) {
+    header .logo-container { padding-left: 20px !important; }
+    header .brand { margin-left: 8px; }
+  }
+</style>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="nav-shell"><a class="brand" href="../index.html"><img src="../Fotos/logo/logo.png" alt="Logotipo">
+                Congregación Mita</a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="../Doctrina/doctrina.html">¿Quiénes somos?</a></li>
+                    <li><a href="../Lideres_Espirituales/LideresEspirituales.html">Líderes espirituales</a></li>
+                    <li><a href="carrusel.html">Países</a></li>
+                    <li><a href="../Preguntas_frecuentes/preguntas_frecuentes.html">Preguntas frecuentes</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">Congregación Mita</p>
+                <h1>Costa Rica</h1>
+                <p>Información de contacto de nuestra congregación.</p>
+            </div>
+        </section>
+        <nav class="country-nav" aria-label="Navegación de países"><a class="active" href="costa_rica.html">Inicio</a><a
+                href="galeriapaises.html">Países</a><a href="carrusel.html">Carrusel</a><a href="resenacr.html">Reseña
+                histórica</a></nav>
+        <section class="locations">
+            <div class="section-heading">
+                <p class="eyebrow">Dirección</p>
+                <h2>San José</h2>
+            </div>
+            <div class="location-grid">
+                <article class="location-card featured">
+                    <div class="location-content"><span class="card-label">Congregación Mita</span>
+                        <h3>San José</h3>
+                        <address>A un lado de KoreAutos, avenida 50A, San Sebastián, San José, Costa Rica.</address>
+                        <div class="card-actions"><a class="map-link" href="https://goo.gl/maps/BqBo7DwCbyE4po5EA"
+                                target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot"
+                                    aria-hidden="true"></i> Ver ubicación</a><button class="copy-button" type="button"
+                                data-copy="A un lado de KoreAutos, avenida 50A, San Sebastián, San José, Costa Rica."><i
+                                    class="fa-regular fa-copy" aria-hidden="true"></i> Copiar</button><a
+                                class="map-link" href="tel:+50622860196">+506 2286-0196</a></div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+  <footer>
+    <div class="socialMediaIcons">
+      <div class="wrapper">
+        <a href="https://www.instagram.com/congregacionmitainc/" target="_blank">
+          <div class="button">
+            <div class="icon"><i class="fa-brands fa-instagram"></i></div>
+            <span>Instagram</span>
+          </div>
+        </a>
+
+        <a href="https://www.facebook.com/CongregacionMita" target="_blank">
+          <div class="button">
+            <div class="icon"><i class="fa-brands fa-facebook"></i></div>
+            <span>Facebook</span>
+          </div>
+        </a>
+
+        <a href="https://www.youtube.com/@CongregacionMitaInc/videos" target="_blank">
+          <div class="button">
+            <div class="icon"><i class="fa-brands fa-youtube"></i></div>
+            <span>Youtube</span>
+          </div>
+        </a>
+
+        <a href="mailto:oots@congregacionmita.org">
+          <div class="button">
+            <div class="icon"><i class="fa-solid fa-envelope"></i></div>
+            <span>Contacto</span>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <div class="divider-icon" id="dividerIconFooter">
+      <p><img src="../Fotos/logo/logo.png" /></p>
+    </div>
+
+    <div class="footer-bottom">
+      <p>
+        Congregación Mita Inc. Copyright © 2026 Derechos Reservados. Términos y Condiciones
+      </p>
+    </div>
+  </footer>
+    <script>document.querySelectorAll(".copy-button").forEach(b => b.addEventListener("click", () => navigator.clipboard.writeText(b.dataset.copy)));</script>
+<script id="dropdown-hover-script">
+  (() => {
+    const supportsHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+    if (!supportsHover) return;
+    document.querySelectorAll('.main-nav details').forEach((menu) => {
+      menu.addEventListener('mouseenter', () => { menu.open = true; });
+      menu.addEventListener('mouseleave', () => { menu.open = false; });
+    });
+  })();
+</script>
+</body>
+
+</html>
